@@ -1,0 +1,10 @@
+/stems
+/build
+/replay
+/cover
+/cover2
+/stems.csv
+/*.bin
+/*.dat
+/*.log
+/cost*.tsv

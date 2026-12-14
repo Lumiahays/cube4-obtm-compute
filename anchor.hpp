@@ -1,0 +1,2 @@
+#pragma once
+constexpr unsigned ANCHOR_A=201486, ANCHOR_B=1844321, ANCHOR_D=14731408, ANCHOR_P=0;
