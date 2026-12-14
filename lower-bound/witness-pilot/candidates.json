@@ -1,0 +1,14 @@
+{
+  "metric": "4x4x4 OBTM",
+  "candidates": [],
+  "controls": [
+    {
+      "id": "CTRL-08",
+      "scramble": "R2 U F' R' U' B2 D' F R F' U"
+    },
+    {
+      "id": "CTRL-01",
+      "scramble": "R2 U R' U' B2 F D2 Fw' D F L' F"
+    }
+  ]
+}

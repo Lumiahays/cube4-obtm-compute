@@ -1,0 +1,20 @@
+{
+  "candidates": {},
+  "excluded_through_35": [],
+  "controls": {
+    "CTRL-08": {
+      "role": "short_replay_only",
+      "wing_to": 8,
+      "solution": "U' F R' F' D B2 U R F U' R2",
+      "solution_cost": 11,
+      "eligible": false
+    },
+    "CTRL-01": {
+      "role": "short_replay_only",
+      "wing_to": 1,
+      "solution": "F' L F' D' Fw D2 F' B2 U R U' R2",
+      "solution_cost": 12,
+      "eligible": false
+    }
+  }
+}

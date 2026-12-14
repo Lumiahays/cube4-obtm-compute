@@ -1,0 +1,7 @@
+{
+  "status": "NO_WORK",
+  "reason": "No full-state candidate was nominated. Replay controls already have short solutions.",
+  "target_max_cost": 35,
+  "candidate_ids": [],
+  "shards": []
+}
