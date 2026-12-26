@@ -1,0 +1,2 @@
+# Exact A4 × corner quotient key for final complement16
+58 Q split into nonidentity classes 1:36 2:12 3:10. All 139200 constructed weak/strong equalities pass. 16 same rectangle 34879734 physical reps each; A rows34879734→194908, candidate pairs48837930→504640, exact NC117072 identical, zero centers. 14 same rectangle NC3688 identical. Full14 new-key comparator is mandatory before final16, local stopped partial; prior original14/15 remain FULL. Full16 still unrun. Handoff ZIP SHA256 40f450b3ba14f9644920652b5f4a268cf9697216dc5fbd8d905a70a23010abc3.
